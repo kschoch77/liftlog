@@ -1,6 +1,6 @@
 # LiftLog
 
-Current version: v1.10.0
+Current version: v1.10.1
 
 Live app: https://liftlog-weld.vercel.app/
 

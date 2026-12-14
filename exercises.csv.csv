@@ -17,7 +17,8 @@ Standing Calf Raise,Legs,Lower,Legs,Sagittal,Extension,Calf Extension,Machine - 
 Cable Chest Fly,Push,Upper,Chest,Transverse,Adduction,Chest Fly,Machine - Pin-loaded,Standing,Bilateral,Simultaneous,Neutral,Stack,Chest
 Pec Deck / Machine Chest Fly,Push,Upper,Chest,Transverse,Adduction,Chest Fly,Machine - Pin-loaded,Seated,Bilateral,Simultaneous,Neutral,Stack,Chest
 Flat DB Chest Fly,Push,Upper,Chest,Transverse,Adduction,Chest Fly,Bench,Flat,Bilateral,Simultaneous,Neutral,Dumbbell,Chest,Shoulders
-Flat BB Bench Press,Push,Upper,Chest,Transverse,Adduction,Chest Press,Bench,Flat,Bilateral,Simultaneous,Pronated,Barbell,Chest,Shoulders,Triceps
+Bottom-Half DB Chest Fly,Push,Upper,Chest,Transverse,Adduction,Chest Fly,Bench,Flat,Bilateral,Simultaneous,Neutral,Dumbbell,Chest,Shoulders
+Flat BB Bench Press,Push,Upper,Chest,Transverse,Adduction,Chest Press,Bench,Flat,Bilateral,Simultaneous,Pronated,Barbell,Chest,Shoulders
 Flat DB Bench Press,Push,Upper,Chest,Transverse,Adduction,Chest Press,Bench,Flat,Bilateral,Simultaneous,Pronated,Dumbbell,Chest,Shoulders
 Flat Machine Chest Press,Push,Upper,Chest,Transverse,Adduction,Chest Press,Machine - Pin-loaded,Flat,Bilateral,Simultaneous,Pronated,Stack,Chest,Shoulders
 Flat Plate-loaded Chest Press,Push,Upper,Chest,Transverse,Adduction,Chest Press,Machine - Plate-loaded,Flat,Bilateral,Simultaneous,Pronated,Plate,Chest,Shoulders
@@ -36,6 +37,7 @@ Machine Hip Adduction,Legs,Lower,Legs,Frontal,Adduction,Hip Adduction,Machine - 
 Cable Glute Kickback,Legs,Lower,Legs,Sagittal,Extension,Hip Extension,Machine - Pin-loaded,Standing,Unilateral,Alternating,No Grip,Stack,Glutes/Hips
 Back Extension,Legs,Lower,Legs,Sagittal,Extension,Hip Extension,Bench,Other,Bilateral,Simultaneous,No Grip,Bodyweight,Glutes/Hips
 Hanging Leg Raise,Legs,Lower,Legs,Sagittal,Flexion,Hip Flexion,Rack,Hanging,Bilateral,Simultaneous,No Grip,Bodyweight,Abs
+Roman Chair Leg Raise,Legs,Lower,Legs,Sagittal,Flexion,Hip Flexion,Bench,Other,Bilateral,Simultaneous,No Grip,Bodyweight,Abs
 Lying Leg Raise / Dragon Flag,Legs,Lower,Legs,Sagittal,Flexion,Hip Flexion,Bench,Flat,Bilateral,Simultaneous,No Grip,Bodyweight,Abs
 Hanging Knee Raise,Legs,Lower,Legs,Sagittal,Flexion,Hip Flexion,Rack,Hanging,Bilateral,Simultaneous,No Grip,Bodyweight,Abs
 Deadlift,Legs,Lower,Legs,Sagittal,Extension,Hip Hinge,Rack,Standing,Bilateral,Simultaneous,Mix,Barbell,Glutes/Hips,Hamstrings
@@ -57,6 +59,7 @@ Seated Wide-grip Cable Row,Pull,Upper,Back,Sagittal,Extension,Horizontal Row,Mac
 Single-arm Cable Row,Pull,Upper,Back,Sagittal,Extension,Horizontal Row,Machine - Pin-loaded,Seated,Unilateral,Alternating,Neutral,Stack,Mid-Back
 Chest-supported T-Bar Row,Pull,Upper,Back,Sagittal,Extension,Horizontal Row,Machine - Plate-loaded,Standing,Bilateral,Simultaneous,Neutral,Plate,Mid-Back,Lats
 Meadows Row,Pull,Upper,Back,Sagittal,Extension,Horizontal Row,Rack,Standing,Unilateral,Alternating,Pronated,Barbell,Mid-Back
+Pendlay Deficit Row,Pull,Upper,Back,Sagittal,Extension,Horizontal Row,Rack,Standing,Bilateral,Simultaneous,Pronated,Barbell,Mid-Back
 Leg Curl,Legs,Lower,Legs,Sagittal,Flexion,Knee Curl,Machine - Pin-loaded,Seated,Bilateral,Simultaneous,No Grip,Stack,Hamstrings
 Single-Leg Leg Curl,Legs,Lower,Legs,Sagittal,Flexion,Knee Curl,Machine - Pin-loaded,Seated,Unilateral,Alternating,No Grip,Stack,Hamstrings
 Lying Leg Curl,Legs,Lower,Legs,Sagittal,Flexion,Knee Curl,Machine - Pin-loaded,Prone,Bilateral,Simultaneous,No Grip,Stack,Hamstrings
@@ -74,6 +77,7 @@ Step-up,Legs,Lower,Legs,Sagittal,Flexion,Lunge,Bench,Standing,Unilateral,Alterna
 Cable Rear Delt Fly / Reverse Fly,Pull,Upper,Shoulders,Transverse,Abduction,Reverse Fly,Machine - Pin-loaded,Standing,Bilateral,Simultaneous,Neutral,Stack,Shoulders,Mid-Back
 Machine Rear Delt Fly / Reverse Pec Deck,Pull,Upper,Shoulders,Transverse,Abduction,Reverse Fly,Machine - Pin-loaded,Seated,Bilateral,Simultaneous,Neutral,Stack,Shoulders,Mid-Back
 DB Rear Delt Fly / Reverse Fly,Pull,Upper,Shoulders,Transverse,Abduction,Reverse Fly,Bench,Incline,Bilateral,Simultaneous,Neutral,Dumbbell,Shoulders,Mid-Back
+1-Arm 45° Cable Rear Delt Flye,Pull,Upper,Shoulders,Transverse,Abduction,Reverse Fly,Machine - Pin-loaded,Standing,Unilateral,Alternating,Neutral,Stack,Shoulders,Mid-Back
 DB Lateral Raise / Shoulder Fly,Push,Upper,Shoulders,Frontal,Abduction,Shoulder Abduction,Free Area,Standing,Bilateral,Simultaneous,Neutral,Dumbbell,Shoulders
 Cable Lateral Raise / Shoulder Fly,Push,Upper,Shoulders,Frontal,Abduction,Shoulder Abduction,Machine - Pin-loaded,Standing,Unilateral,Alternating,Neutral,Stack,Shoulders
 High Cable Lateral Raise / Shoulder Fly,Push,Upper,Shoulders,Frontal,Abduction,Shoulder Abduction,Machine - Pin-loaded,Standing,Unilateral,Alternating,Neutral,Stack,Shoulders
@@ -90,14 +94,16 @@ Arnold Press,Push,Upper,Shoulders,Sagittal,Flexion,Shoulder Press,Bench,Seated,B
 Ab Crunch,Legs,Lower,Legs,Sagittal,Flexion,Spinal Flexion,Free Area,Flat,Bilateral,Simultaneous,No Grip,Bodyweight,Abs
 Cable Crunch,Legs,Lower,Legs,Sagittal,Flexion,Spinal Flexion,Machine - Pin-loaded,Kneeling,Bilateral,Simultaneous,Neutral,Stack,Abs
 Machine Crunch,Legs,Lower,Legs,Sagittal,Flexion,Spinal Flexion,Machine - Pin-loaded,Seated,Bilateral,Simultaneous,Neutral,Stack,Abs
-Bulgarian Split Squat,Legs,Lower,Legs,Sagittal,Flexion,Squat,Bench,Standing,Unilateral,Alternating,Neutral,Dumbbell,Quads,Glutes/Hips
+DB Bulgarian Split Squat,Legs,Lower,Legs,Sagittal,Flexion,Squat,Bench,Standing,Unilateral,Alternating,Neutral,Dumbbell,Quads,Glutes/Hips
 DB Split Squat,Legs,Lower,Legs,Sagittal,Flexion,Squat,Free Area,Standing,Unilateral,Alternating,Neutral,Dumbbell,Quads,Glutes/Hips
 BB Back Squat,Legs,Lower,Legs,Sagittal,Flexion,Squat,Rack,Standing,Bilateral,Simultaneous,Pronated,Barbell,Quads,Glutes/Hips
 BB Front Squat,Legs,Lower,Legs,Sagittal,Flexion,Squat,Rack,Standing,Bilateral,Simultaneous,Pronated,Barbell,Quads,Glutes/Hips
 Hack Squat,Legs,Lower,Legs,Sagittal,Flexion,Squat,Machine - Plate-loaded,Standing,Bilateral,Simultaneous,No Grip,Plate,Quads,Glutes/Hips
+Smith Machine Squat,Legs,Lower,Legs,Sagittal,Flexion,Squat,Machine - Plate-loaded,Standing,Bilateral,Simultaneous,No Grip,Plate,Quads,Glutes/Hips
 Goblet Squat,Legs,Lower,Legs,Sagittal,Flexion,Squat,Free Area,Standing,Bilateral,Simultaneous,Neutral,Kettlebell,Quads,Glutes/Hips
 Tricep Pushdown / Extension,Push,Upper,Arms,Sagittal,Extension,Tricep Extension,Machine - Pin-loaded,Standing,Bilateral,Simultaneous,Pronated,Stack,Triceps
 SA Cable Tricep Pushdown / Extension,Push,Upper,Arms,Sagittal,Extension,Tricep Extension,Machine - Pin-loaded,Standing,Unilateral,Alternating,Neutral,Stack,Triceps
+SA Cable Tricep Kickback,Push,Upper,Arms,Sagittal,Extension,Tricep Extension,Machine - Pin-loaded,Other,Unilateral,Alternating,Neutral,Stack,Triceps
 Overhead Cable Tricep Extension,Push,Upper,Arms,Sagittal,Extension,Tricep Extension,Machine - Pin-loaded,Standing,Bilateral,Simultaneous,Neutral,Stack,Triceps
 Skullcrusher / Lying Tricep Extension,Push,Upper,Arms,Sagittal,Extension,Tricep Extension,Bench,Flat,Bilateral,Simultaneous,Pronated,Barbell,Triceps
 Wide-grip Lat Pull-down,Pull,Upper,Back,Frontal,Adduction,Vertical Pull,Machine - Pin-loaded,Seated,Bilateral,Simultaneous,Pronated,Stack,Lats,Mid-Back

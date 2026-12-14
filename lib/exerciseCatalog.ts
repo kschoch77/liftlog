@@ -12,6 +12,15 @@ export type ExerciseCatalogEntry = {
 
 export const exerciseCatalog: ExerciseCatalogEntry[] = [
   {
+    "name": "1-Arm 45° Cable Rear Delt Flye",
+    "primaryMuscleGroup": "Shoulders",
+    "additionalPrimaryMuscleGroup": "Mid-Back",
+    "sourceWeightType": "Stack",
+    "defaultWeightType": "weight",
+    "movementCategory": "Reverse Fly",
+    "equipment": "Machine - Pin-loaded"
+  },
+  {
     "name": "Ab Crunch",
     "primaryMuscleGroup": "Abs",
     "additionalPrimaryMuscleGroup": undefined,
@@ -138,12 +147,12 @@ export const exerciseCatalog: ExerciseCatalogEntry[] = [
     "equipment": "Bench"
   },
   {
-    "name": "Bulgarian Split Squat",
-    "primaryMuscleGroup": "Quads",
-    "additionalPrimaryMuscleGroup": "Glutes/Hips",
+    "name": "Bottom-Half DB Chest Fly",
+    "primaryMuscleGroup": "Chest",
+    "additionalPrimaryMuscleGroup": "Shoulders",
     "sourceWeightType": "Dumbbell",
     "defaultWeightType": "weight",
-    "movementCategory": "Squat",
+    "movementCategory": "Chest Fly",
     "equipment": "Bench"
   },
   {
@@ -334,6 +343,15 @@ export const exerciseCatalog: ExerciseCatalogEntry[] = [
     "defaultWeightType": "weight",
     "movementCategory": "Bicep Curl",
     "equipment": "Free Area"
+  },
+  {
+    "name": "DB Bulgarian Split Squat",
+    "primaryMuscleGroup": "Quads",
+    "additionalPrimaryMuscleGroup": "Glutes/Hips",
+    "sourceWeightType": "Dumbbell",
+    "defaultWeightType": "weight",
+    "movementCategory": "Squat",
+    "equipment": "Bench"
   },
   {
     "name": "DB Hammer Curl",
@@ -849,6 +867,15 @@ export const exerciseCatalog: ExerciseCatalogEntry[] = [
     "equipment": "Machine - Pin-loaded"
   },
   {
+    "name": "Pendlay Deficit Row",
+    "primaryMuscleGroup": "Mid-Back",
+    "additionalPrimaryMuscleGroup": undefined,
+    "sourceWeightType": "Barbell",
+    "defaultWeightType": "weight",
+    "movementCategory": "Horizontal Row",
+    "equipment": "Rack"
+  },
+  {
     "name": "Pin-loaded Leg Press",
     "primaryMuscleGroup": "Quads",
     "additionalPrimaryMuscleGroup": "Glutes/Hips",
@@ -885,12 +912,30 @@ export const exerciseCatalog: ExerciseCatalogEntry[] = [
     "equipment": "Free Area"
   },
   {
+    "name": "Roman Chair Leg Raise",
+    "primaryMuscleGroup": "Abs",
+    "additionalPrimaryMuscleGroup": undefined,
+    "sourceWeightType": "Bodyweight",
+    "defaultWeightType": "bodyweight",
+    "movementCategory": "Hip Flexion",
+    "equipment": "Bench"
+  },
+  {
     "name": "Rope Face Pull",
     "primaryMuscleGroup": "Shoulders",
     "additionalPrimaryMuscleGroup": undefined,
     "sourceWeightType": "Stack",
     "defaultWeightType": "weight",
     "movementCategory": "Horizontal Row",
+    "equipment": "Machine - Pin-loaded"
+  },
+  {
+    "name": "SA Cable Tricep Kickback",
+    "primaryMuscleGroup": "Triceps",
+    "additionalPrimaryMuscleGroup": undefined,
+    "sourceWeightType": "Stack",
+    "defaultWeightType": "weight",
+    "movementCategory": "Tricep Extension",
     "equipment": "Machine - Pin-loaded"
   },
   {
@@ -1072,6 +1117,15 @@ export const exerciseCatalog: ExerciseCatalogEntry[] = [
     "defaultWeightType": "weight",
     "movementCategory": "Tricep Extension",
     "equipment": "Bench"
+  },
+  {
+    "name": "Smith Machine Squat",
+    "primaryMuscleGroup": "Quads",
+    "additionalPrimaryMuscleGroup": "Glutes/Hips",
+    "sourceWeightType": "Plate",
+    "defaultWeightType": "weight",
+    "movementCategory": "Squat",
+    "equipment": "Machine - Plate-loaded"
   },
   {
     "name": "Standing BB Shoulder Press",
